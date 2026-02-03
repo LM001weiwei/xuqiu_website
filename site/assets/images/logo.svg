@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60">
+  <rect width="100%" height="100%" fill="#4F46E5" rx="8" />
+  <text x="20" y="37" font-family="Roboto, Arial, sans-serif" font-size="20" fill="#fff">慕课风格原型</text>
+</svg>

@@ -1,0 +1,27 @@
+/* Custom styles for MOOC-like prototype */
+:root{
+  --primary:#4F46E5;
+  --accent:#FF6B3A;
+  --card-bg:#ffffff;
+  --muted:#6b7280;
+}
+.hero{
+  background: linear-gradient(135deg, rgba(79,70,229,0.95), rgba(99,102,241,0.95));
+  color: white;
+  padding: 56px 24px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+.hero .container{max-width:1100px;margin:0 auto;}
+.hero h1{font-size:36px;margin:0 0 8px;}
+.hero p{font-size:18px;color:rgba(255,255,255,0.9);margin:0 0 16px}
+.hero .cta{display:inline-block;padding:10px 18px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none;font-weight:600}
+.course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px}
+.course-card{background:var(--card-bg);border-radius:8px;padding:18px;box-shadow:0 6px 18px rgba(16,24,40,0.06);border:1px solid rgba(15,23,42,0.04)}
+.course-card h3{margin:0 0 8px}
+.course-card p{color:var(--muted);margin:0 0 12px}
+.course-meta{font-size:13px;color:var(--muted)}
+/* Responsive tweaks */
+@media (max-width:640px){
+  .hero h1{font-size:28px}
+}

@@ -1,0 +1,9 @@
+{
+  "name": "需求网站",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "mkdocs serve --dev-addr=127.0.0.1:8000",
+    "build": "mkdocs build -d public",
+    "preview": "npm run build && python -m http.server 8000 --directory public --bind 127.0.0.1"
+  }
+}
